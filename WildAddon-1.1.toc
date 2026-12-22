@@ -4,6 +4,5 @@
 ## Author: Jaliborc (João Cardoso)
 ## Category: Libraries
 ## Dependencies: LibStub
-## OptionalDeps: WoWUnit
 
 WildAddon-1.1.lua
