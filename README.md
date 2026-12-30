@@ -1,4 +1,4 @@
-# WildAddon-1.1 :computer:
+# WildAddon-1.1 💻
 [![Patreon](http://img.shields.io/badge/news%20&%20rewards-patreon-ff4d42)](https://www.patreon.com/jaliborc)
 [![Paypal](http://img.shields.io/badge/donate-paypal-1d3fe5)](https://www.paypal.me/jaliborc)
 [![Discord](http://img.shields.io/badge/discuss-discord-5865F2)](https://bit.ly/discord-jaliborc)
@@ -30,5 +30,5 @@ Objects created using `:NewAddon` come with a set of predefined methods:
 
 Additionally, `:OnLoad()`, if defined, will be called on each object once the game has started and the addon is ready to load.
 
-### :warning: Reminder!
-If you use this library, please list it as one of your dependencies in the CurseForge admin system. It's a big help! :+1:
+### ⚠️ Reminder!
+If you use this library, please list it as one of your dependencies in the CurseForge admin system. It's a big help! 👍
